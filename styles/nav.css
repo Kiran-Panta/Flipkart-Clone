@@ -1,0 +1,128 @@
+.container{
+    height: 70px;
+    width: 100%;
+    border: 2px solid black;
+    background-color: white;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.left{
+    height: 60px;
+    width: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    cursor: pointer;
+}
+.left img{
+    height: 40px;
+}
+
+.center{
+    height: 41px;
+    width: 740px;
+    display: flex;
+    align-items: center;
+    border-radius: 6px;
+    background-color:rgba(190, 199, 247,0.2)
+    
+}
+.center i{
+    height: 41px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 4px;
+}
+.center input{
+    height: 35px;
+    width: 95%;
+    border: none;
+    outline: none;
+    font-size: 19px;
+    background-color: transparent;
+    color: rgba(0, 0, 0, 0.8);
+}
+.right{
+    height: 60px;
+    width: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.right .login{
+    height: 41px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.right h5{
+     font-size: 17px;
+    font-weight: 500;
+    opacity: 0.8;
+}
+/* during the js (dynamic changes here */
+.login:hover{
+    background-color: blueviolet;
+    border-radius: 5px;
+    color: white;
+}
+.login .userkey{
+    font-size: 20px;
+    opacity: 0.7;
+}
+.login .downkey{
+    font-size: 10px;
+    opacity: 0.7;
+}
+.right .cart i{
+    font-size: 20px;
+    opacity: 0.7;
+}
+.right .cart{
+    height: 41px;
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.right .store{
+    height: 41px;
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.right .store i{
+    font-size: 20px;
+    opacity: 0.7;
+}
+
+.threedas{
+    cursor: pointer;
+    height: 60px;
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.threedas i{
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+}
+.threedas i:hover{
+    border: 1px solid rgb(137, 137, 137);
+    border-radius: 5px;
+    background-color: rgb(158, 217, 217);
+}
